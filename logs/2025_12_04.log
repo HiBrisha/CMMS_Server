@@ -1,0 +1,105 @@
+[2025-12-04 13:27:24] INFO: Connecting to the database...
+[2025-12-04 13:27:24] INFO: Connection to the database was successful!
+[2025-12-04 13:27:24] INFO: Starting HTTP server on port 8080...
+[2025-12-04 13:28:42] INFO: Connecting to the database...
+[2025-12-04 13:28:42] INFO: Connection to the database was successful!
+[2025-12-04 13:28:42] INFO: Starting HTTP server on port 8080...
+[2025-12-04 13:34:43] INFO: Connecting to the database...
+[2025-12-04 13:34:43] INFO: Connection to the database was successful!
+[2025-12-04 13:34:43] INFO: Starting HTTP server on port 8080...
+[2025-12-04 13:39:44] INFO: Connecting to the database...
+[2025-12-04 13:39:44] INFO: Connection to the database was successful!
+[2025-12-04 13:39:44] INFO: Starting HTTP server on port 8080...
+[2025-12-04 14:48:09] INFO: Database connected!
+[2025-12-04 14:48:09] INFO: HTTP Server running on :8080
+[2025-12-04 15:46:17] INFO: Database connected!
+[2025-12-04 15:46:17] INFO: HTTP Server running on :8080
+[2025-12-04 15:46:42] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 15:46:43] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 15:46:43] WARN: Wrong password for hieu.nguyen | failed_attempts=1
+[2025-12-04 15:46:43] WARN: failed login for user=hieu.nguyen: invalid credentials
+[2025-12-04 15:51:59] INFO: Database connected!
+[2025-12-04 15:51:59] INFO: HTTP Server running on :8080
+[2025-12-04 15:52:09] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 15:52:09] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 15:52:09] INFO: Login successful for hieu.nguyen
+[2025-12-04 15:52:09] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 15:53:44] INFO: Database connected!
+[2025-12-04 15:53:44] INFO: HTTP Server running on :8080
+[2025-12-04 15:54:34] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 15:54:34] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 15:54:34] INFO: Login successful for hieu.nguyen
+[2025-12-04 15:54:34] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 15:58:03] INFO: Database connected!
+[2025-12-04 15:58:03] INFO: HTTP Server running on :8080
+[2025-12-04 16:00:19] INFO: Database connected!
+[2025-12-04 16:00:19] INFO: HTTP Server running on :8080
+[2025-12-04 16:00:21] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:00:21] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:00:21] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:00:21] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:01:31] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:01:31] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:01:31] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:01:31] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:09:48] INFO: Database connected!
+[2025-12-04 16:09:48] INFO: HTTP Server running on :8080
+[2025-12-04 16:09:57] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:09:57] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:09:57] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:09:57] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:14:50] INFO: Database connected!
+[2025-12-04 16:14:50] INFO: HTTP Server running on :8080
+[2025-12-04 16:14:59] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:14:59] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:14:59] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:14:59] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:15:08] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:15:08] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:15:08] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:15:08] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:15:54] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:15:54] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:15:54] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:15:54] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:16:57] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:16:57] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:16:57] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:16:57] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:17:25] INFO: Database connected!
+[2025-12-04 16:17:25] INFO: HTTP Server running on :8080
+[2025-12-04 16:17:33] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:17:33] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:17:33] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:17:33] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:22:58] INFO: Database connected!
+[2025-12-04 16:22:58] INFO: HTTP Server running on :8080
+[2025-12-04 16:23:07] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:23:07] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:23:07] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:23:07] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:27:09] INFO: Database connected!
+[2025-12-04 16:27:09] INFO: HTTP Server running on :8080
+[2025-12-04 16:27:33] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:27:33] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:27:33] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:27:33] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:30:18] INFO: Database connected!
+[2025-12-04 16:30:18] INFO: HTTP Server running on :8080
+[2025-12-04 16:30:30] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:30:30] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:30:30] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:30:30] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:30:51] INFO: retrieved 20 users
+[2025-12-04 16:31:13] INFO: retrieved 20 users
+[2025-12-04 16:50:01] INFO: Database connected!
+[2025-12-04 16:50:01] INFO: HTTP Server running on :8080
+[2025-12-04 16:50:10] INFO: Login attempt for username=hieu.nguyen
+[2025-12-04 16:50:10] DEBUG: User found: id=1 active=true locked=false
+[2025-12-04 16:50:10] INFO: Login successful for hieu.nguyen
+[2025-12-04 16:50:10] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-04 16:50:14] INFO: retrieved 20 users
+[2025-12-04 16:50:44] INFO: retrieved 20 users
+[2025-12-04 16:53:24] INFO: retrieved 20 users
+[2025-12-04 16:54:25] INFO: retrieved 20 users
+[2025-12-04 16:59:26] INFO: retrieved 20 users

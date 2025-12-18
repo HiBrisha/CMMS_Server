@@ -1,0 +1,82 @@
+[2025-12-06 09:34:00] INFO: Database connected!
+[2025-12-06 09:34:00] INFO: HTTP Server running on :8080
+[2025-12-06 09:34:08] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 09:34:08] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 09:34:08] INFO: Login successful for hieu.nguyen
+[2025-12-06 09:34:08] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 09:48:25] INFO: Database connected!
+[2025-12-06 09:48:25] INFO: HTTP Server running on :8080
+[2025-12-06 09:50:12] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 09:50:12] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 09:50:12] INFO: Login successful for hieu.nguyen
+[2025-12-06 09:50:12] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 09:53:34] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 09:53:34] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 09:53:34] INFO: Login successful for hieu.nguyen
+[2025-12-06 09:53:34] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 09:58:10] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 09:58:10] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 09:58:10] INFO: Login successful for hieu.nguyen
+[2025-12-06 09:58:10] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:01:31] INFO: Database connected!
+[2025-12-06 10:01:31] INFO: HTTP Server running on :8080
+[2025-12-06 10:01:46] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:01:46] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:01:46] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:01:46] INFO: Generated access token exp=1764991006 (2025-12-06T10:16:46+07:00)
+[2025-12-06 10:01:46] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:07:38] INFO: Database connected!
+[2025-12-06 10:07:38] INFO: HTTP Server running on :8080
+[2025-12-06 10:07:52] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:07:52] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:07:52] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:07:52] INFO: Generated access token exp=1764991372 (2025-12-06T10:22:52+07:00)
+[2025-12-06 10:07:52] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:09:41] INFO: Database connected!
+[2025-12-06 10:09:41] INFO: HTTP Server running on :8080
+[2025-12-06 10:10:02] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:10:02] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:10:02] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:10:02] INFO: Generated access token exp=1764991502 (2025-12-06T10:25:02+07:00)
+[2025-12-06 10:10:02] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:12:30] INFO: Database connected!
+[2025-12-06 10:12:30] INFO: HTTP Server running on :8080
+[2025-12-06 10:12:38] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:12:38] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:12:38] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:12:38] INFO: Generated access token exp=1764991658 (2025-12-06T10:27:38+07:00)
+[2025-12-06 10:12:38] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:12:45] INFO: retrieved 20 users
+[2025-12-06 10:17:30] INFO: Database connected!
+[2025-12-06 10:17:30] INFO: HTTP Server running on :8080
+[2025-12-06 10:17:50] WARN: invalid login JSON
+[2025-12-06 10:18:00] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:18:00] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:18:00] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:18:00] INFO: Generated access token exp=1764991980 (2025-12-06T10:33:00+07:00)
+[2025-12-06 10:18:00] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:19:20] INFO: retrieved 20 users
+[2025-12-06 10:27:36] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:27:36] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:27:36] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:27:36] INFO: Generated access token exp=1764992556 (2025-12-06T10:42:36+07:00)
+[2025-12-06 10:27:36] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:27:45] INFO: Login attempt for username=hieu.nguyen
+[2025-12-06 10:27:45] DEBUG: User found: id=1 active=true locked=false
+[2025-12-06 10:27:45] INFO: Login successful for hieu.nguyen
+[2025-12-06 10:27:45] INFO: Generated access token exp=1764992565 (2025-12-06T10:42:45+07:00)
+[2025-12-06 10:27:45] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-06 10:29:50] INFO: retrieved 20 users
+[2025-12-06 10:30:41] INFO: List called 20 offset 0
+[2025-12-06 10:30:41] ERROR: List failed error mssql: Incorrect syntax near 'LIMIT'.
+[2025-12-06 10:30:41] ERROR: List WorkOrders failedmssql: Incorrect syntax near 'LIMIT'.
+[2025-12-06 10:32:08] INFO: Database connected!
+[2025-12-06 10:32:08] INFO: HTTP Server running on :8080
+[2025-12-06 10:32:14] INFO: List called 20 offset 0
+[2025-12-06 10:32:14] ERROR: List failed error mssql: Incorrect syntax near '?'.
+[2025-12-06 10:32:14] ERROR: List WorkOrders failedmssql: Incorrect syntax near '?'.
+[2025-12-06 10:41:18] INFO: Database connected!
+[2025-12-06 10:41:18] INFO: HTTP Server running on :8080
+[2025-12-06 10:41:43] INFO: List called 20 offset 0
+[2025-12-06 10:41:44] INFO: List success count 20
+[2025-12-06 10:41:44] INFO: WorkOrders list fetched 20

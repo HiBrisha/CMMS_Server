@@ -1,0 +1,38 @@
+{
+  "cockroach": {
+    "URL": "postgresql://MinhHieu:wFMRpXClaEwxIbNEdQen7Q@boreal-mantis-5552.8nk.cockroachlabs.cloud:26257/User?sslmode=verify-full"
+  },
+  "database": {
+    "server": "localhost",
+    "port": 1433,
+    "user": "admin",
+    "password": "Pass@work1",
+    "name": "eng"
+  },
+  "directory": {
+    "logs": "logs"
+  },
+  "structure": [
+    {"name": "ElementID", "type": "int", "tag": "db:\"element_id\""},
+    {"name": "Unit", "type": "string", "tag": "db:\"unit\""},
+    {"name": "Area", "type": "string", "tag": "db:\"area\""},
+    {"name": "Line", "type": "string", "tag": "db:\"line\""},
+    {"name": "Machine", "type": "string", "tag": "db:\"machine\""},
+    {"name": "IP", "type": "string", "tag": "db:\"IP\""},
+    {"name": "Description", "type": "string", "tag": "db:\"Description\""},
+    {"name": "Status", "type": "string", "tag": "db:\"Status\""}
+  ],
+  "query": {
+    "D10": "SELECT [element_id], [unit], [area], [line], [machine], [IP], [Description], [Status] FROM [TESTING].[dbo].[Coherent_Tag_Runtime_Press_RA1.1] WHERE area LIKE 'D10'",
+    "params": [
+      {
+        "name": "param1",
+        "value": "value1"
+      },
+      {
+        "name": "param2",
+        "value": "value2"
+      }
+    ]
+  }
+}

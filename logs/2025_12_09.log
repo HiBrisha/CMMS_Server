@@ -1,0 +1,131 @@
+[2025-12-09 08:38:00] INFO: Database connected!
+[2025-12-09 08:38:00] INFO: HTTP Server running on :8080
+[2025-12-09 08:38:22] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 08:38:22] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 08:38:22] INFO: Login successful for hieu.nguyen
+[2025-12-09 08:38:22] INFO: Generated access token exp=1765245202 (2025-12-09T08:53:22+07:00)
+[2025-12-09 08:38:22] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 08:38:55] INFO: CreateWorkOrder called
+[2025-12-09 08:38:55] WARN: CreateWorkOrder: empty id
+[2025-12-09 08:38:55] ERROR: CreateWorkOrder failedid cannot be empty
+[2025-12-09 08:39:03] INFO: CreateWorkOrder called
+[2025-12-09 08:39:03] WARN: CreateWorkOrder: empty id
+[2025-12-09 08:39:03] ERROR: CreateWorkOrder failedid cannot be empty
+[2025-12-09 08:39:32] INFO: List called 20 offset 0
+[2025-12-09 08:39:32] INFO: List success count 20
+[2025-12-09 08:39:32] INFO: WorkOrders list fetched 20
+[2025-12-09 15:01:49] INFO: Database connected!
+[2025-12-09 15:01:49] INFO: HTTP Server running on :8080
+[2025-12-09 15:02:07] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 15:02:07] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 15:02:07] INFO: Login successful for hieu.nguyen
+[2025-12-09 15:02:07] INFO: Generated access token exp=1765268227 (2025-12-09T15:17:07+07:00)
+[2025-12-09 15:02:07] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 15:05:24] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 15:05:24] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 15:05:24] INFO: Login successful for hieu.nguyen
+[2025-12-09 15:05:24] INFO: Generated access token exp=1765268424 (2025-12-09T15:20:24+07:00)
+[2025-12-09 15:05:24] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 15:13:35] INFO: List called 0 offset 0
+[2025-12-09 15:13:35] INFO: List success count 20
+[2025-12-09 15:13:35] INFO: WorkOrders list fetched 20
+[2025-12-09 15:13:48] INFO: List called 0 offset 0
+[2025-12-09 15:13:48] INFO: List success count 20
+[2025-12-09 15:13:48] INFO: WorkOrders list fetched 20
+[2025-12-09 15:13:57] INFO: List called 0 offset 0
+[2025-12-09 15:13:57] INFO: List success count 20
+[2025-12-09 15:13:57] INFO: WorkOrders list fetched 20
+[2025-12-09 15:32:07] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 15:32:07] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 15:32:07] INFO: Login successful for hieu.nguyen
+[2025-12-09 15:32:07] INFO: Generated access token exp=1765270027 (2025-12-09T15:47:07+07:00)
+[2025-12-09 15:32:07] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 15:32:09] INFO: retrieved 20 users
+[2025-12-09 15:32:13] INFO: List called 0 offset 0
+[2025-12-09 15:32:13] INFO: List success count 20
+[2025-12-09 15:32:13] INFO: WorkOrders list fetched 20
+[2025-12-09 15:33:19] INFO: List called 0 offset 0
+[2025-12-09 15:33:19] INFO: List success count 20
+[2025-12-09 15:33:19] INFO: WorkOrders list fetched 20
+[2025-12-09 15:33:36] INFO: List called 0 offset 0
+[2025-12-09 15:33:37] INFO: List success count 20
+[2025-12-09 15:33:37] INFO: WorkOrders list fetched 20
+[2025-12-09 15:35:02] INFO: List called 0 offset 0
+[2025-12-09 15:35:02] INFO: List success count 20
+[2025-12-09 15:35:02] INFO: WorkOrders list fetched 20
+[2025-12-09 15:35:04] INFO: List called 0 offset 0
+[2025-12-09 15:35:04] INFO: List success count 20
+[2025-12-09 15:35:04] INFO: WorkOrders list fetched 20
+[2025-12-09 15:35:12] INFO: List called 0 offset 0
+[2025-12-09 15:35:12] INFO: List success count 20
+[2025-12-09 15:35:12] INFO: WorkOrders list fetched 20
+[2025-12-09 15:35:16] INFO: List called 0 offset 0
+[2025-12-09 15:35:16] INFO: List success count 20
+[2025-12-09 15:35:16] INFO: WorkOrders list fetched 20
+[2025-12-09 15:35:19] INFO: retrieved 20 users
+[2025-12-09 15:35:21] INFO: List called 0 offset 0
+[2025-12-09 15:35:21] INFO: List success count 20
+[2025-12-09 15:35:21] INFO: WorkOrders list fetched 20
+[2025-12-09 15:43:48] INFO: Database connected!
+[2025-12-09 15:43:48] INFO: HTTP Server running on :8080
+[2025-12-09 15:43:52] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 15:43:52] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 15:43:52] INFO: Login successful for hieu.nguyen
+[2025-12-09 15:43:52] INFO: Generated access token exp=1765270732 (2025-12-09T15:58:52+07:00)
+[2025-12-09 15:43:52] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 15:43:54] INFO: List called 0 offset 0
+[2025-12-09 15:43:54] INFO: List success count 20
+[2025-12-09 15:43:54] INFO: WorkOrders list fetched 20
+[2025-12-09 15:44:16] INFO: List called 0 offset 0
+[2025-12-09 15:44:16] INFO: List success count 20
+[2025-12-09 15:44:16] INFO: WorkOrders list fetched 20
+[2025-12-09 15:45:15] INFO: List called 0 offset 0
+[2025-12-09 15:45:15] INFO: List success count 20
+[2025-12-09 15:45:15] INFO: WorkOrders list fetched 20
+[2025-12-09 15:45:35] INFO: List called 0 offset 0
+[2025-12-09 15:45:35] INFO: List success count 20
+[2025-12-09 15:45:35] INFO: WorkOrders list fetched 20
+[2025-12-09 15:46:59] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 15:46:59] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 15:46:59] INFO: Login successful for hieu.nguyen
+[2025-12-09 15:46:59] INFO: Generated access token exp=1765270919 (2025-12-09T16:01:59+07:00)
+[2025-12-09 15:46:59] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 15:47:17] INFO: List called 20 offset 0
+[2025-12-09 15:47:17] INFO: List success count 20
+[2025-12-09 15:47:17] INFO: WorkOrders list fetched 20
+[2025-12-09 15:49:40] INFO: List called 0 offset 0
+[2025-12-09 15:49:40] INFO: List success count 20
+[2025-12-09 15:49:40] INFO: WorkOrders list fetched 20
+[2025-12-09 15:50:16] INFO: List called 0 offset 0
+[2025-12-09 15:50:17] INFO: List success count 20
+[2025-12-09 15:50:17] INFO: WorkOrders list fetched 20
+[2025-12-09 15:50:57] INFO: List called 0 offset 0
+[2025-12-09 15:50:57] INFO: List success count 20
+[2025-12-09 15:50:57] INFO: WorkOrders list fetched 20
+[2025-12-09 15:51:41] INFO: List called 0 offset 0
+[2025-12-09 15:51:41] INFO: List success count 20
+[2025-12-09 15:51:41] INFO: WorkOrders list fetched 20
+[2025-12-09 16:02:08] INFO: Database connected!
+[2025-12-09 16:02:08] INFO: HTTP Server running on :8080
+[2025-12-09 16:02:14] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 16:02:14] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 16:02:14] INFO: Login successful for hieu.nguyen
+[2025-12-09 16:02:14] INFO: Generated access token exp=1765271834 (2025-12-09T16:17:14+07:00)
+[2025-12-09 16:02:14] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 16:02:16] INFO: List called 0 offset 0
+[2025-12-09 16:02:16] INFO: List success count 20
+[2025-12-09 16:02:16] INFO: WorkOrders list fetched 20
+[2025-12-09 16:28:29] INFO: Login attempt for username=hieu.nguyen
+[2025-12-09 16:28:29] DEBUG: User found: id=1 active=true locked=false
+[2025-12-09 16:28:29] INFO: Login successful for hieu.nguyen
+[2025-12-09 16:28:29] INFO: Generated access token exp=1765273409 (2025-12-09T16:43:29+07:00)
+[2025-12-09 16:28:29] INFO: user login successful: username=hieu.nguyen id=1
+[2025-12-09 16:28:30] INFO: List called 0 offset 0
+[2025-12-09 16:28:30] INFO: List success count 20
+[2025-12-09 16:28:30] INFO: WorkOrders list fetched 20
+[2025-12-09 16:29:19] INFO: List called 0 offset 0
+[2025-12-09 16:29:19] INFO: List success count 20
+[2025-12-09 16:29:19] INFO: WorkOrders list fetched 20
+[2025-12-09 16:29:35] INFO: List called 0 offset 0
+[2025-12-09 16:29:35] INFO: List success count 20
+[2025-12-09 16:29:35] INFO: WorkOrders list fetched 20
